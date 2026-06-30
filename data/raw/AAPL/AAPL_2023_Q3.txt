@@ -1,0 +1,742 @@
+Moderator
+00:00:00
+Good day, and welcome to the Apple Q3 Fiscal Year 2023 Earnings Conference Call. Today's call is being recorded. At this time, for opening remarks and introductions, I would like to turn the call over to Saori Casey, Vice President of Finance. Please go ahead.
+
+Saori Casey
+Saori Casey
+VP of Finance at Apple
+00:00:15
+Thank you. Good afternoon, and thank you for joining us. Speaking first today is Apple CEO, Tim Cook, and he'll be followed by CFO, Luca Maestri. After that, we'll open the call to questions from analysts. Please note that some of the information you'll hear during our discussion today will consist of forward-looking statements, including, without limitation, those regarding revenue, gross margin, operating expenses, other income and expense, taxes, capital allocation, and future business outlook, including the potential impact of macroeconomic conditions on the company's business and the results of operations. These statements involve risks and uncertainties that may cause actual results or trends to differ materially from our forecast. For more information, please refer to the risk factors discussed in Apple's most recently filed annual report on Form 10-K and the Form 8-K filed with the SEC today, along with the associated press release.
+
+Saori Casey
+Saori Casey
+VP of Finance at Apple
+00:01:16
+Apple assumes no obligation to update any forward-looking statements, which speak only as of the date they're made. I'd now like to turn the call over to Tim for introductory remarks.
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:01:29
+Thank you, Saori. Good afternoon, everyone, and thanks for joining us. Today, Apple is reporting revenue of $81.8 billion for the June quarter, better than our expectations. We continue to see strong results in emerging markets, driven by robust sales of iPhone, with June quarter total revenue records in India, Indonesia, Mexico, the Philippines, Poland, Saudi Arabia, Turkey, and the UAE. We set June quarter records in a number of other countries as well, including France, the Netherlands, and Austria. We set an all-time revenue record in services, driven by more than one billion paid subscriptions. We continued to face an uneven macroeconomic environment, including nearly 4 percentage points of foreign exchange headwinds. On a constant currency basis, we grew compared to the prior year's quarter in aggregate and in the majority of markets we track.
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:02:35
+We continue to manage deliberately and innovate relentlessly, we are driven by the sense of possibility those efforts inspire. To that end, before I turn to the quarter in more detail, I want to take a moment to acknowledge the unprecedented innovations we were proud to announce at our Worldwide Developers Conference. In addition to extraordinary new Macs and incredible updates to our software platforms, we had the chance to introduce the world to spatial computing. We were so pleased to share the revolutionary Apple Vision Pro with the world, a bold new product unlike anything else created before. Apple Vision Pro is a marvel of engineering, built on decades of innovation only possible at Apple. It is the most advanced personal electronic device ever created, we've been thrilled by the reaction from press, analysts, developers, and content creators who've had the chance to try it.
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:03:39
+We can't wait to get it into customers' hands early next year. Now let me share more with you on our June quarter results, beginning with iPhone. iPhone revenue came in at $39.7 billion for the quarter, down 2% from the year-ago quarter's record performance. On a constant currency basis, iPhone revenue grew, and we had a June quarter record for switchers, reflecting the popularity of the iPhone lineup. iPhone 14 customers continue to praise the exceptional battery life and essential health and safety features, while iPhone 14 Plus users are loving the new, larger screen size. With Dynamic Island always on display and the most powerful camera system ever in an iPhone, the iPhone 14 Pro lineup is our best ever. Turning to Mac, we recorded $6.8 billion in revenue, down 7% year-over-year.
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:04:42
+We are proud to have completed the transition of our entire Mac lineup to run exclusively on Apple silicon. We are also excited to have introduced the new 15-inch MacBook Air during the quarter, the world's best 15-inch laptop and one of the best Macs we've ever made. We launched two new powerhouses in computing, Mac Studio with M2 Max and M2 Ultra, and Mac Pro with M2 Ultra, which are the most powerful Macs we've ever made. iPad revenue was $5.8 billion for the June quarter, down 20% year-over-year, in part due to a difficult compare because of the timing of the iPad Air launch last year. Customers are loving iPad's versatility and exceptional value. There was a great deal of excitement from creatives when we brought Final Cut Pro and Logic Pro to iPad this spring.
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:05:40
+With the back-to-school season in full swing, iPad has the power to help students tackle the toughest assignments. Across wearables, home, and accessories, revenue was $8.3 billion, up 2% year-over-year and in line with our expectations. Packed with features to empower users to live a healthier life, Apple Watch and Apple Watch Ultra continue to help people take the next step on their wellness journey. As I mentioned earlier, last quarter, we held our biggest and most exciting WWDC yet. We were thrilled to welcome developers from across the globe to Apple Park, both in person and virtually, and to share some stunning new announcements with the world. In addition to Apple Vision Pro and the new Macs that we introduced, we had the chance to reveal some truly remarkable new innovations to our software platforms.
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:06:39
+From exciting new features like Live Voicemail and StandBy in iOS 17, to new tools for users to work, play, and personalize their experience in macOS Sonoma and iPadOS 17, to a fresh design and new workout capabilities in watchOS 10, there's so much coming later this year to empower users to get more out of their devices, and we think they're going to instantly love these new features. It was also an exciting quarter for services, where revenue reached $21.2 billion and saw a sequential acceleration to an 8% year-over-year increase, better than we expected. We set an all-time revenue record for total services and in a number of categories, including video, AppleCare, cloud, and payment services. Since we introduced Apple Pay almost a decade ago, customers have been loving how easy it is to make purchases online, in apps, and in stores.
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:07:43
+We're also pleased to see Apple Card build on the success of Apple Pay. Designed with our users' financial health in mind, Apple Card has become one of the most successful credit card programs in the U.S., with award-winning customer satisfaction. This spring, we introduced a new high-yield savings account for Apple Card customers, which has become incredibly popular, with customers already making more than $10 billion in deposits. Meanwhile, Apple TV+ continues to provide a spectacular showcase of imaginative storytelling. Recently, fans welcomed new series like Hijack and Silo, as well as returning fan favorites like Foundation and The Afterparty. In the few years since its launch, Apple TV+ has earned more than 1,500 nominations and 370 wins. That includes the 54 Emmy Award nominations across 13 titles that Apple TV+ received last month.
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:08:50
+It's also been an exciting time for sports on Apple TV+. Soccer legend Lionel Messi made his debut with Major League Soccer last month, and fans all over the world tuned in with MLS Season Pass. We are excited about our MLS partnership, and we're thrilled to see Messi suiting up with Inter Miami. Just in time for summer concert season, Apple Music launched new discovery features celebrating live music, including venue guides in Apple Maps and set lists from tours of major artists. These new features and others join a lineup of updates coming later this year to make services more powerful, more useful, and more fun than ever. Everything we do is in service of our customers, and retail is where we bring the best of Apple. During the quarter, we opened the Apple Store online in Vietnam, and we're excited to connect with more customers there.
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:09:49
+We also redesigned our first-ever Apple Store, located in Tysons Corner, Northern Virginia, with inclusive, innovative, and sustainable design enhancements. We opened a beautiful new store beneath our new London headquarters in the historic Battersea Power Station. The performance of the stores we opened in India this spring exceeded our initial expectations. With every product we create, every feature we develop, and every interaction we share with our customers, we lead with the values we stand for. We believe in creating technology that serves all of humanity, which is why accessibility has always been a core value that we embed in everything we do.
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:10:36
+On Global Accessibility Awareness Day, we unveiled some extraordinary new tools for cognitive, vision, hearing, and mobile accessibility that will be available later this year, including Assistive Access, which distills apps to their most essential features, and Personal Voice, which allows users to create a synthesized voice that sounds just like them. Building technology in service of our customers also means protecting their privacy, which we believe is a fundamental human right. That's why we were pleased to announce major updates to Safari Private Browsing, Communication Safety, and Lockdown Mode to further safeguard our users. As part of our efforts to build a better world, we announced that we've more than doubled our initial commitment to our Racial Equity and Justice Initiative to more than $200 million. We will continue to do our part to support education, economic empowerment, and criminal justice reform work.
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:11:39
+While supporting efforts to advance equity and opportunity, we continue to build a culture of belonging at Apple and a workforce that reflects the communities we serve. Through our environmental work, we're making strides in our commitment to leave the world better than we found it. Last month, Apple joined with global nonprofit Acumen in a new effort to improve livelihoods in India through clean energy innovation, and we are as committed as ever to our Apple 2030 goal to be carbon neutral across our entire supply chain and the life cycle of our products. We've long held that education is the great equalizer. With that in mind, we're expanding Apple Learning Coach, a free professional learning program that teaches educators how to get more out of Apple technology in the classroom. To date, we've welcomed more than 1,900 educators across the US to the program.
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:12:41
+By the end of the year, we'll offer Apple Learning Coach in 12 more countries. As we're connecting with teachers, we're also celebrating the graduations of students at our app developer academies around the world. From Detroit to Naples to Riyadh and more, we're excited to watch these talented developers embark on careers in coding and find ways to make a positive difference in their communities. Apple remains a champion of innovation, a company fueled by boundless creativity, driven by a deep sense of mission, and guided by the unshakable belief that a great idea can change the world. Looking ahead, we'll continue to manage for the long term, always pushing the limits of what's possible and always putting the customer at the center of everything we do. With that, I'll turn it over to Luca.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:13:39
+Thank you, Tim. Good afternoon, everyone. Revenue for the June quarter was $81.8 billion, down 1% from last year and better than our expectations, despite nearly 4 percentage points of negative impact from foreign exchange. On a constant currency basis, our revenue grew year-over-year in total and in the majority of the markets we track. We set June quarter records in both Europe and Greater China and continued to see strong performance across our emerging markets, driven by iPhone. Products revenue was $60.6 billion, down 4% from last year, as we faced FX headwinds and an uneven macroeconomic environment. However, our installed base reached an all-time high across all geographic segments, driven by a June quarter record for iPhone switchers and high new-to rates in Mac, iPad, and Watch, coupled with very high levels of customer satisfaction and loyalty.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:14:44
+Our services revenue set an all-time record of $21.2 billion, up 8% year-over-year, and grew double digits in constant currency. Our performance was strong around the world as we reached all-time services revenue records in Americas and Europe and June quarter records in Greater China and rest of Asia Pacific. Company gross margin was 44.5%, a record level for the June quarter and up 20 basis points sequentially, driven by cost savings and favorable mix shift towards services, partially offset by a seasonal loss of leverage. Products gross margin was 35.4%, down 130 basis points from last quarter due to seasonal loss of leverage and mix, partially offset by favorable costs. Services gross margin was 70.5%, decreasing 50 basis points sequentially.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:15:41
+Operating expenses of $13.4 billion were below the low end of the guidance range we provided at the beginning of the quarter and decelerated from the March quarter. We continue to take a deliberate approach in managing our spend with strong focus on innovation and new product development. The results of these actions delivered net income of $19.9 billion, diluted earnings per share of $1.26, up 5% versus last year, and very strong operating cash flow of $26.4 billion. Let me now provide more detail for each of our revenue categories. iPhone revenue was $39.7 billion, down 2% year-over-year, but grew on a constant currency basis.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:16:27
+We set revenue records in several markets around the world, including an all-time record in India and June quarter records in Latin America, the Middle East and Africa, Indonesia, the Philippines, Italy, the Netherlands, and the U.K. Our iPhone active installed base grew to a new all-time high, thanks to a June quarter record in switchers. This is a testament to our extremely high levels of customer satisfaction, which 451 Research recently measured at 98% for the iPhone 14 family in the U.S. Mac generated $6.8 billion in revenue, down 7% year-over-year. We continue to invest in our Mac portfolio, and this past quarter, we were pleased to complete the transition to Apple silicon for the entire lineup. This transition has driven both strong upgrade activity and a high number of new customers.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:17:23
+In fact, almost half of Mac buyers during the quarter were new to the product. We also saw reported customer satisfaction of 96% for Mac in the U.S. iPad revenue was $5.8 billion, down 20% year-over-year, in line with our expectations. These results were driven by a difficult compare against the full quarter impact of the iPad Air launch in the prior year. At the same time, we continue to attract a large number of new customers to the iPad installed base, with over half of the customers who purchased iPads during the quarter being new to the product. The latest reports from 451 Research indicate customer satisfaction of 96% in the U.S. Wearables, home, and accessories revenue was $8.3 billion, up 2% year-over-year, with a June quarter record in Greater China and strong performance in several emerging markets.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:18:18
+We continue to see Apple Watch expand its reach, with about two-thirds of customers purchasing an Apple Watch during the quarter being new to the product. This is combined with very high levels of customer satisfaction, which was recently reported at 98% in the United States. Moving on to services, we reached a new all-time revenue record of $21.2 billion, with year-over-year growth accelerating sequentially to 8% and up double digits in constant currency. In addition to the all-time records Tim mentioned earlier, we also set June quarter records for advertising, App Store, and music. We are very pleased with our performance in services, which is a direct reflection of our ecosystem strength. First, our installed base of over two billion active devices continues to grow at a nice pace and establishes a solid foundation for the future expansion of our ecosystem.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:19:16
+Second, we see increased customer engagement with our services. Both our transacting accounts and paid accounts grew double digits year-over-year, each reaching a new all-time high. Third, our paid subscriptions showed strong growth. This past quarter, we reached an important milestone and passed one billion paid subscriptions across the services on our platform, up 150 million during the last 12 months, and nearly double the number of paid subscriptions we had only three years ago. Finally, we continue to improve the breadth and the quality of our current services. From 20 new games on Apple Arcade, to brand-new content on Apple TV+, to the launch of our high-yield savings account with Apple Card. Our customers are loving these enhanced offerings. Turning to the enterprise market, our customers are leveraging Apple products every day to help improve productivity and attract talent.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:20:14
+Blackstone, a global investment management firm, is expanding its Apple footprint from their corporate iPhone fleet to now offering the MacBook Air, powered by M2, to all of their corporate employees and portfolio companies. Gilead, a leading biopharmaceutical company, has deployed thousands of iPads globally to their sales team. Over the last six months, they have also doubled their Mac user base by making MacBook Air available to more employees, with a focus on user experience and strong security. Let me now turn to our cash position and capital return program. We ended the quarter with over $166 billion in cash and marketable securities. We repaid $7.5 billion in maturing debt, while issuing $5.2 billion of new debt and increasing commercial paper by $2 billion, leaving us with total debt of $109 billion.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:21:12
+As a result, net cash was $57 billion at the end of the quarter. During the quarter, we returned over $24 billion to shareholders, including $3.8 billion in dividends and equivalents, and $18 billion through open market repurchases of 103 million Apple shares. We continue to believe there is great value in our stock and maintain our target of reaching a net cash neutral position over time. As we move ahead into the September quarter, I'd like to review our outlook, which includes the types of forward-looking information that Saori referred to at the beginning of the call. We expect our September quarter year-over-year revenue performance to be similar to the June quarter, assuming that the macroeconomic outlook doesn't worsen from what we are projecting today for the current quarter.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:22:02
+Foreign exchange will continue to be a headwind, and we expect a negative year-over-year revenue impact of over 2 percentage points. We expect iPhone and services year-over-year performance to accelerate from the June quarter. We expect the revenue for both Mac and iPad to decline by double digits year-over-year due to difficult compares, particularly on the Mac. For both products, we experienced supply disruptions from factory shutdowns in the June quarter a year ago, and we are able to fulfill significant pent-up demand in the year-ago September quarter. We expect gross margin to be between 44%-45%. We expect OpEx to be between $13.5 billion-$13.7 billion. We expect OIE to be around -$250 million, excluding any potential impact from the mark-to-market of minority investments, and our tax rate to be around 16%.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:23:05
+Finally, today, our board of directors has declared a cash dividend of $0.24 per share of common stock, payable on August 17th, 2023, to shareholders of record as of August 14th, 2023. With that, let's open the call to questions.
+
+Saori Casey
+Saori Casey
+VP of Finance at Apple
+00:23:24
+Thank you, Luca. We ask you, limit yourself to two questions. Operator, may we have the first question, please?
+
+Moderator
+00:23:33
+Certainly. We will go ahead and take our first question from Shannon Cross with Credit Suisse. Please go ahead.
+
+Shannon Cross
+Shannon Cross
+Managing Director and Equity Analyst at Credit Suisse
+00:23:40
+Thank you very much, and nice to speak with you. Tim, you mentioned, and actually Luca, too, you mentioned an uneven macro environment during the quarter several times on the call. I'm wondering if you can talk on a geographic basis about some of the trends you're seeing in iPhone. I'm specifically wondering, you know, how demand is trending within re-
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:24:02
+Sorry, Shannon, I'll answer it. I didn't get the, the end of your question.
+
+Moderator
+00:24:11
+I think she has dropped.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:24:13
+Okay, well, let me, let me answer the, the question for the, the part that I could follow. On a geographic basis, we've had great performance for iPhone in emerging markets. We set June quarter records in many of the emerging markets. We grew in total, double digits, and the performance was strong across the board in emerging markets from China, where our performance improved from -3% to +8% in the June quarter, and we grew double digits in constant currency, to many other areas around the world. From India, where again, we set a June quarter record with very strong performance there. Indonesia, Southeast Asia in general, Latin America, Middle East. It's been really good there.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:25:19
+We also, as, as you can see from our geographic segments, we had a slight acceleration of performance in the Americas, primarily in the United States. We declined there because the smartphone market has been, you know, in a decline for the last couple of quarters in the United States.
+
+Shannon Cross
+Shannon Cross
+Managing Director and Equity Analyst at Credit Suisse
+00:25:53
+Thank you very much. Sorry about that. I'm not sure why I cut off. In terms of gross margin, you were at the high end of the range for this, and you guided to 45% at the high end, which is, you know, I think higher than I remember in 20 years of covering you.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:26:08
+Yeah.
+
+Shannon Cross
+Shannon Cross
+Managing Director and Equity Analyst at Credit Suisse
+00:26:08
+How should we think about puts and takes of gross margin and, you know, what. It seems like there's, like, a perfect storm of good things. I just maybe if you can talk about how you're thinking about it more holistically. Thank you.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:26:19
+Yeah, I think you remember correctly, Shannon, because the 44.5% for the June quarter is an all-time record for us in June. We were up 20 basis points sequentially. It was driven by cost savings and a mix shift towards services, which obviously helps company gross margins, partially offset by the seasonal loss of leverage. We have a commodity environment that is favorable to us. Our product mix is quite strong at this point. So, with the exception of foreign exchange, which continues to be a drag, and it was a significant drag on a year-over-year basis, Yeah, we are in a good position right now.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:27:12
+We are in a good position for the June quarter, and as I mentioned, we expect similar level of gross margins for the same reasons, frankly, for the September quarter.
+
+Shannon Cross
+Shannon Cross
+Managing Director and Equity Analyst at Credit Suisse
+00:27:26
+Thank you very much.
+
+Suhasini Chandramouli
+Suhasini Chandramouli
+Director of Investor Relations at Apple
+00:27:30
+Next question, please.
+
+Moderator
+00:27:34
+Our next question comes from Wamsi Mohan of Bank of America. Please go ahead.
+
+Wamsi Mohan
+Wamsi Mohan
+Senior IT Hardware Analyst at Bank of America
+00:27:40
+Yes, thank you so much. Luca, can you just give us a little more color around the guidance, your overall revenue performance? You called out similar. Obviously, you absorbed a higher FX impact this quarter versus your guide, and you also noted services acceleration. Just wondering, you know, when you think about that comment on iPhone acceleration, is that on a reported basis, is that constant currency basis? Is there something that's changing in terms of seasonality, perhaps, for you, that is causing not as much step-up in product revenue as typical on a sequential basis? I will follow up.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:28:21
+Yes, all our comments are in reported currency, not in constant currency, in relation to the outlook. We said acceleration sequentially for iPhone and for services, but we're also pointing out, and this is where I think, Wamsi, you're referring to some seasonality issues, we also said that for Mac and iPad, we expect to decline double digits. The reason for that is that we have a very difficult compare versus last year. You, you, you remember that a year ago in the June quarter, we had factory shutdowns for both Mac and iPad, we were able to fill the pent-up demand from those shutdowns during the September quarter. An unusual level of activity that we had a year ago, now obviously the compare is difficult.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:29:20
+We expect both iPad and Mac to be down double-digits, which offset the acceleration that I mentioned for iPhone and services.
+
+Wamsi Mohan
+Wamsi Mohan
+Senior IT Hardware Analyst at Bank of America
+00:29:33
+Okay. Thank you, Luca. Tim, I was wondering if you could update us on what percent of iPhones are sold on some type of installment basis now versus full upfront payment on a global basis, and maybe some thoughts on if you expect similar promotional activity from carriers, especially in the U.S., that seem to be grappling with a lot of cash flow issues this particular year. Thank you so much.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:29:58
+Wamsi, I'll take it. From a... We've done a really good job over the last few years with affordability programs around the world, directly in our direct channel and, and with our partners, around the world. The majority of iPhone at this point are sold, using, some kind of a program, trade-ins, installments, some kind of financing. And that percentage, which again, it's well over 50%, is very similar, across developed and emerging markets. We want to do more of that because we think it really helps reduce the affordability threshold for our products, and we think it, it is also one of the reasons why our product mix has been very strong during the last couple of cycles. We will continue to push, on that front.
+
+Wamsi Mohan
+Wamsi Mohan
+Senior IT Hardware Analyst at Bank of America
+00:30:59
+Okay. Thank you, Luca.
+
+Suhasini Chandramouli
+Suhasini Chandramouli
+Director of Investor Relations at Apple
+00:31:03
+Thank you, Wamsi. Next question, please.
+
+Moderator
+00:31:06
+Our next question is from David Vogt with UBS. Please go ahead.
+
+David Vogt
+David Vogt
+Managing Director and Senior Equity Analyst at UBS
+00:31:10
+Great. Thanks, guys, for taking my questions. I just wanted to follow up on two points that both you, Tim and Luca made about growth and maybe commodities. Just to be clear, I know you're talking about an acceleration in iPhone, but the comp is about two point easier from FX. I just wanna understand, is that on a like-for-like basis, excluding the currency improvement of about two points from the June quarter to the September quarter? From a commodity perspective, I know last quarter you talked about buying a lot of inventory at favorable prices, which was, you know, an incredibly smart strategy. Where do you sit today, and what's sort of the timing or the duration of that commodity sort of backlog that you have as we think about next quarter and the subsequent quarters?
+
+David Vogt
+David Vogt
+Managing Director and Senior Equity Analyst at UBS
+00:31:53
+How far does that get you out into the future from this favorable cost dynamic? Thanks.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:31:57
+Let me start again. I just wanna be clear about the guidance, the outlook guidance that we provided. We're referring entirely to reported numbers, so they take into account the fact that we have a slight improvement in foreign exchange. When I talk about similar performance, I refer to reported performance in the June quarter and then the reported performance in the September quarter. Again, we expect on a reported basis, our iPhone performance to accelerate, our services performance to accelerate, and iPad and Mac to decline double digits. On the commodity front, as I mentioned, the environment is favorable. We always make sure that we take advantage of the opportunities that are available in the market, and we will continue to do that going forward.
+
+David Vogt
+David Vogt
+Managing Director and Senior Equity Analyst at UBS
+00:32:59
+Luca, any sense on how long that gives you a runway today based on what you currently have? Give us a sense for at least the short-term tail end.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:33:08
+I don't want to speculate past the September quarter because that's the horizon where we provide guidance, and I've said, you know, that the guidance for September is $44 to $45, which you know is historically very high, obviously that reflects a favorable environment for us.
+
+Suhasini Chandramouli
+Suhasini Chandramouli
+Director of Investor Relations at Apple
+00:33:32
+Thank you, David.
+
+David Vogt
+David Vogt
+Managing Director and Senior Equity Analyst at UBS
+00:33:33
+Great. Thanks a lot, guys.
+
+Suhasini Chandramouli
+Suhasini Chandramouli
+Director of Investor Relations at Apple
+00:33:35
+Can we have the next question, please?
+
+Moderator
+00:33:38
+Our next question is from Erik Woodring with Morgan Stanley. Please go ahead.
+
+Erik Woodring
+Erik Woodring
+Executive Director and Equity Research Analyst at Morgan Stanley
+00:33:44
+Hey, guys. Thank you for for taking my question. I have two as well. Maybe if we just start kind of big picture, you know, Tim or Luca, I was, I was wondering if you could just kind of share some incremental color on, on how you think the consumer is behaving today versus 90 days ago, and maybe how that differs by region. Meaning, are there any signs that consumer is incrementally more willing to spend on things like consumer electronics, or is there still relative caution in the market? Are there any regions where you're seeing more strength in the consumer? How sustainable do you think some of that strength or weakness could be based on some of the KPIs you track? I have a follow-up. Thanks.
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:34:20
+Yeah. Hi, David, it's Tim. If, if you sort of step around the world, we did exceptionally well in emerging markets last quarter, and even, even better on a, on a constant currency basis, and so emerging markets was a strength. If you look at China, in China, we went from a -3% in Q2 to a +8% in Q3, and so in, in China, we had an acceleration. If you look at the U.S., which is obviously in the Americas segment and is the vast majority of what's in there, there was also a slight acceleration sequentially, although the Americas is still declining somewhat year-over-year, as you can see on the data sheet. The, the primary reason for that is that it's a challenging smartphone market in the U.S. currently.
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:35:29
+In Europe, Europe saw a record quarter for the June quarter, a record. Some really good, really good signs in most places in the world.
+
+Erik Woodring
+Erik Woodring
+Executive Director and Equity Research Analyst at Morgan Stanley
+00:35:50
+Awesome. Thank you for that color, Tim.
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:35:52
+Yeah.
+
+Erik Woodring
+Erik Woodring
+Executive Director and Equity Research Analyst at Morgan Stanley
+00:35:53
+You know, maybe, Luca, a question for you. You know, I think it's been about three quarters now where we've seen OpEx either grow below historical seasonality or come in below your expectations. I think this is the first time we've seen R&D grow less than 10% year-over-year since fiscal 2Q 2007. Can you maybe just talk about some of the cost actions you're taking, and as you look forward, you know, what are the indicators that you're really evaluating that would give you greater confidence in perhaps returning back to a more seasonal cadence of OpEx spending, or is this just a new normal that we should be expecting? That's it for me. Thank you so much.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:36:29
+Well, obviously, obviously, we, we look at the environment and, and we know that, you know, this has been, you know, an uncertain period for the last few quarters, and so we decided to be deliberate in what we do in terms of controlling our spend. And there's many areas across the company that we, we working on, and we've been quite effective at slowing down the spend. We, we slowed down also the hiring within the company in several areas, and we very pleased with the, with our ability to, to decelerate some of the, some of the expense growth, taking into account the, you know, the overall macro situation. We will continue to, to manage, you know, deliberately.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:37:23
+You can see that, we continue to grow our R&D costs faster than the rest of the company, as G&A is actually growing at a much slower pace, because obviously our focus continues to be in innovation and product development, and we continue to do that.
+
+Suhasini Chandramouli
+Suhasini Chandramouli
+Director of Investor Relations at Apple
+00:37:43
+Thank you, Erik. May we have the next question, please?
+
+Moderator
+00:37:48
+Our next question is from Michael Ng with Goldman Sachs. Please go ahead.
+
+Michael Ng
+Michael Ng
+Equity Research Analyst at Goldman Sachs
+00:37:54
+Hey, good afternoon. I just have two questions as well. First, it was encouraging to see the services outperformance in the quarter, you know, up double digits on a FX-neutral basis and more services acceleration next quarter on a reported basis. I was just wondering if you could just talk a little bit more about, you know, key underlying drivers for the confidence in the services acceleration next quarter. You know, understanding the FX ease a little bit, but, you know, anything to call out as it relates to, you know, things in Apple Search Ads that's helping. You're obviously making a lot of investments in Apple TV+ between MLS and the Canal+ deal. So any thoughts there would be great. Thank you.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:38:34
+Yeah. Yes, Michael, you're correct. I mean, clearly we've seen an improvement in the June quarter, and we expect further improvement in the September quarter. In June, the performance was across the board. Tim and I mentioned we set records really across the board. You know, we had, all-time records in Cloud, in Video, in AppleCare, in Payments, and June quarter records in App Store, Advertising, and Music. We saw improvement in all our, our services, services categories. We think the situation will continue to improve as we go through September. That's very positive because, not only good for the financial results, but obviously it shows, a high level of engagement of our customers in the ecosystem, which is, which is very important for us.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:39:33
+It's really the sum of all the things that I mentioned in my, in my prepared remarks. It goes from the fact that our installed base continues to grow, so we've got a larger pool of customers, to the fact that our customers are more engaged, as we have more transacting accounts and paid accounts on the, on the ecosystem. You know, the subscriptions business is very healthy with, you know, growth of 150 million paid subscriptions just in the last 12 months. It's almost double to what we had three years ago. Of course, we are providing more and more content to our users. The combination of all these things gives us good confidence for September.
+
+Michael Ng
+Michael Ng
+Equity Research Analyst at Goldman Sachs
+00:40:21
+Great. Thank you very much. Just as a related follow-up, it's about the hardware install base and services ARPU. You know, I, I thought it was curious when you talked about the services strengths, you talked about the, the two billion plus install base. When you think about the opportunity to increase the services ARPU, do you really think about it internally on a per active iPhone user basis or on a per device basis? You know, said differently, I'm just curious where you think about, whether you think there's an incremental opportunity, for, you know, those users that have multiple devices, do you really see a big services ARPU uplift, in that respect? Thank you.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:41:02
+Well, we know that customers that own more than one device are typically more engaged in our ecosystem, and so obviously, they tend to also spend more on the services front. I would say the biggest opportunity is that we know that there's a lot of customers that we have that are very familiar with our ecosystem, they're engaged in the ecosystem, but still today, they're using only the portion of the ecosystem that is free. We think that by offering better content and more content over time, we're gonna be able to attract more of them as paid customers.
+
+Michael Ng
+Michael Ng
+Equity Research Analyst at Goldman Sachs
+00:41:43
+Great. Thank you, Luca.
+
+Suhasini Chandramouli
+Suhasini Chandramouli
+Director of Investor Relations at Apple
+00:41:45
+Thank you, Michael. May I have the next question, please?
+
+Moderator
+00:41:49
+Our next question is from Amit Daryanani with Evercore. Please go ahead.
+
+Amit Daryanani
+Amit Daryanani
+Senior Managing Director at Evercore
+00:41:54
+Yep, thanks for your time. I have two as well. You know, I guess, Luca, maybe we can talk on wearables a bit. The growth over there, I think in constant currency, was fairly impressive at +6%. Just touch on maybe what's driving that, and then how do we think about the wearables segment, heading into the September quarter? I know you talked about a bunch of other ones, but how do we think about wearables into September as well?
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:42:15
+Sorry, Amit, I didn't get the... What, what are you referring to?
+
+Amit Daryanani
+Amit Daryanani
+Senior Managing Director at Evercore
+00:42:22
+Yeah, sorry. I, I was hoping we would, you could talk a bit about the wearables segment, 'cause the growth over there-
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:42:28
+Oh, wearables.
+
+Amit Daryanani
+Amit Daryanani
+Senior Managing Director at Evercore
+00:42:28
+... was fairly impressive.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:42:29
+Yeah.
+
+Amit Daryanani
+Amit Daryanani
+Senior Managing Director at Evercore
+00:42:30
+Then how do you think about it into September as well?
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:42:34
+Yeah. On the wearables front, we had really good performance in Greater China. That's, again, very important for us. It was a June quarter record for Greater China. Very important for us because, again, it shows that the engagement with the ecosystem in a market that is so important for us, like China, continues to grow. It means that there's more and more customers that are owning more than the iPhone. Also, we continue to grow the install base of the category very quickly because, as I mentioned, two-thirds of every buyer of Apple Watch during the course of the June quarter was new to the product. That is all additive to the install base. You know, it's just, you know, just great to see.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:43:31
+The AirPods continue to be a great success in, in the, in the marketplace for us. Things are moving in the right direction there. It's become a very large business for us. We, in wearables, home, and accessories, the last 12 months, we've done $40 billion of business, which is nearly the size of a Fortune 100 company. It's become very important, and it's allowed us to diversify both our revenues and our earnings.
+
+Amit Daryanani
+Amit Daryanani
+Senior Managing Director at Evercore
+00:44:01
+That's really helpful. You know, if I could just follow up, the Europe growth, the growth in Europe at up 5% is fairly notable as well. I, I think you have a few emerging markets that you-
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:44:11
+Yes.
+
+Amit Daryanani
+Amit Daryanani
+Senior Managing Director at Evercore
+00:44:11
+... put in Europe as well, but I would love to understand what's happening in Europe and if there's a thing way, way to think about sort of Western Europe or developed world versus emerging markets over there. Thank you.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:44:21
+Yeah, it's been, you know, very good, primarily on the emerging market side of Europe. You know, we include India and the Middle East and Central and Eastern Europe into the Europe segment. As we mentioned, at the beginning of the call, we had a number of markets that did very well, like France, like Italy, the Netherlands, Austria. It was, it was a good quarter, for Europe.
+
+Suhasini Chandramouli
+Suhasini Chandramouli
+Director of Investor Relations at Apple
+00:44:52
+Thank you, Amit. Can we have the next question, please?
+
+Moderator
+00:44:57
+Our next question is from Harsh Kumar with Piper Sandler. Please go ahead.
+
+Harsh Kumar
+Harsh Kumar
+Managing Director and Senior Research Analyst at Piper Sandler
+00:45:02
+Yeah. Hey, guys. Thanks for letting me ask a question. I had one for Luca and then later on, one for Tim. Luca, for some time now, for many quarters, you've had a currency headwind, a foreign exchange currency headwind. It's conceivable that as rates start to come down, hopefully next year, that the dollar weakens. Could you take us through the mechanism of how that will work on your revenues and for your costs?
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:45:28
+So we, we tend-- we try to hedge our foreign exchange exposures, because we think it's the right approach for the company in terms of minimizing the volatility that necessarily happens, from, from the movements of currencies. We cannot effectively hedge every single exposure around the world because in some cases it is not possible, in other cases, it is prohibitively expensive. We tend to cover all the major currency pairs that we have. About 60% of our business is outside the United States, so it's a very, very large, and I, and I would say, very effective hedging program. So we set up these hedges, and they tend to roll over, roll over very regularly, and then we replace them with new hedges at the new spot rate.
+
+Luca Maestri
+Luca Maestri
+CFO at Apple
+00:46:36
+The impact that we're gonna have on revenue and cost will depend on where the spot rates are at different points in time. Therefore, because of the way the program works, tends to be a bit of a lag in both directions, as the foreign exchange moves over time.
+
+Harsh Kumar
+Harsh Kumar
+Managing Director and Senior Research Analyst at Piper Sandler
+00:47:01
+Understood. Very helpful. For Tim, Tim, historically, for the last many years, carriers in at least the U.S., which I think is your largest market for iPhone, have had programs to help folks upgrade, whether they give a cash rebate or you bring in your old phone, something like that. I'm just curious, as you get into your peak December quarter, if you're aware if these programs are, are in place? The reason why I'm asking is, I think earlier you mentioned that more than 50% of your, your, your phones are sold through some kind of program. I assume the number is even higher in the U.S.
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:47:39
+You know, I don't want to get into revealing specifics and the, the different carriers, but, but generally speaking, I would think that, that it would be quite easy to find a promotion on a phone, provided you're hooking up to a service and either, either switching services, carriers or upgrading, your phone at the, at the same carrier. I think both of those cases today, that you can find promotions out there, and I would expect that you'd be able to do that in, in the December timeframe as well.
+
+Harsh Kumar
+Harsh Kumar
+Managing Director and Senior Research Analyst at Piper Sandler
+00:48:22
+Very well. Thank you.
+
+Suhasini Chandramouli
+Suhasini Chandramouli
+Director of Investor Relations at Apple
+00:48:24
+Thank you, Harsh. Can we have the next question, please?
+
+Moderator
+00:48:28
+Our next question is from Aaron Rakers with Wells Fargo. Please go ahead.
+
+Aaron Rakers
+Aaron Rakers
+Managing Director and Senior Equity Analyst at Wells Fargo
+00:48:34
+Yeah, thank you, for letting us, letting me, letting me ask a question. I have two as well. So, so first of all, I just want to kind of ask Tim, strategically, as we think about, the services growth and, and kind of the content expansion behind that, I'm curious if you could help us maybe appreciate what you've seen from a sporting, perspective in terms of the engagement with MLS?... the engagement with Major League Baseball, and, and how strategically you're thinking about expansion in sports as a key driver of, of services growth going forward?
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:49:05
+You know, we're, we're focused on original content, as you know, with TV Plus. So we're all about giving great storytellers the, the venue to tell great stories and, and hopefully get us all to think a little deeper. Sport is a part of that because sport is the ultimate original story. For MLS, we could not be happier with how the partnership is going. It's clearly in the early days, but we're beating our expectation in terms of subscribers and the fact that Messi went to Inter Miami helped us out there a bit. So we're, we're very excited about it.
+
+Aaron Rakers
+Aaron Rakers
+Managing Director and Senior Equity Analyst at Wells Fargo
+00:49:59
+Yep. Thank, thank you. As a quick follow-up, I'm just curious, an update on. You mentioned in your prepared remarks the continued growth that you've seen in India. I'm curious of, you know, how we think about that market opportunity looking forward? Is there anything that you see evolving that could accelerate, you know, the opportunity for iPhone in that large mobile market?
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:50:21
+You know, we did hit a June quarter revenue record in India, and we grew strong double digits. We also opened our first two retail stores during the quarter, and it's, of course, early going currently, but they're currently beating our expectation in terms of how they're doing. We continue to work on building out the channel, and putting more investment in our direct to consumer offers as well. So I think if you look at it, it's the second largest smartphone market in the world, and we ought to be doing really well there.
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:51:10
+where I'm really pleased with our growth there, we still have a very, very modest and low share in the smartphone market, and so I think that, that it's a huge opportunity for us, and we're, we're, putting the, all of our energies in, in making that occur.
+
+Suhasini Chandramouli
+Suhasini Chandramouli
+Director of Investor Relations at Apple
+00:51:33
+Thank you, Aaron. Can we have the next question, please?
+
+Moderator
+00:51:38
+Our next question comes from Sidney Ho with Deutsche Bank. Please go ahead.
+
+Sidney Ho
+Sidney Ho
+Equity Research Analyst at Deutsche Bank
+00:51:44
+Thank you for taking my question. I just wanted to ask about the AI side of things. Your strategy on AI seems quite different than many of your peers. At least you don't talk too much about that, how much you invest in it. Maybe you can elaborate a little bit on that. Related to that, how do you see your investment in this area turning into financial performance in the future? Is it mainly through faster upgrade cycle, maybe higher ASP, or are you thinking about maybe additional services that you can capitalize on that? Then I have a follow-up.
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:52:18
+If you take a step back, we view AI and machine learning as core fundamental technologies that are integral to virtually every product that we build. So if you think about WWDC in June, we announced some features that will be coming in iOS 17 this fall, like Personal Voice and Live Voicemail. Previously, we had announced life-saving features like Fall Detection and Crash Detection and ECG. None of these features that I just mentioned, and many, many more, would be possible without AI and machine learning, so it's absolutely critical to us. Of course, we've been doing research across a wide range of AI technologies, including generative AI, for years.
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:53:12
+We're gonna continue investing and innovating and responsibly advancing our products with these technologies, with the goal of enriching people's lives, so that's, that's what it's all about for us. As you know, we tend to announce things as they come to market, and that, that's our MO, and I'd like to stick to that.
+
+Sidney Ho
+Sidney Ho
+Equity Research Analyst at Deutsche Bank
+00:53:37
+Okay. That's fair. Thank you.
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:53:38
+Yeah.
+
+Sidney Ho
+Sidney Ho
+Equity Research Analyst at Deutsche Bank
+00:53:39
+Maybe I have a follow-up, is related to you talked about WWDC, where you actually introduced Vision Pro there. Clearly a very big announcement in there. How should we think about the revenue ramp related to the Vision Pro? Is there any catalyst that we should be thinking about that will drive an introduction of that product? Thank you.
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:53:58
+Yeah, there's enormous excitement around the Vision Pro. We're excited internally. Everybody that's been through the demos are, are blown away, whether you're talking about press or analysts or developers. We are now shipping units to the developer community for them to begin working on their apps, and we're looking forward to shipping early next year. We could not be more excited. With it, I'm using the product daily. We're not gonna forecast revenues and, and so forth on the call today, but we're very excited about it.
+
+Suhasini Chandramouli
+Suhasini Chandramouli
+Director of Investor Relations at Apple
+00:54:45
+Thank you, Sidney. Can we have the next question, please?
+
+Moderator
+00:54:50
+Certainly. We will take our last question from Krish Sankar with TD Cowen. Please go ahead.
+
+Krish Sankar
+Krish Sankar
+Managing Director and Senior Research Analyst at TD Cowen
+00:54:56
+Yeah, hi. Thanks for taking my question. I have two of them as well. Number one, on iPhone, Tim, you mentioned about the record number of switchers in the quarter. I'm kind of curious how to think about, you know, given the weak macro and consumer spending, how's the replacement cycle for iPhone? Is it similar, longer, shorter versus prior years? Can you talk a little bit about the demand linearity of iPhone during the June quarter? Then I had a follow-up.
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:55:24
+Switchers were a very key part of our iPhone results for the quarter. We, we did set a record, we set a record in Greater China in particular, and it was at, at the heart of our results there. We, we continue to try to convince more and more people to switch because of our -- the experience and the ecosystem and that, that we can offer them. So I, I think switching is a huge opportunity for us. In terms of the upgrade cycle and so forth, it's very difficult to estimate real time what, what is going on with the upgrade cycle.
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:56:14
+I would say if you think about the iPhone results year-over-year, you have to think about the SE announcement in the year ago quarter, the iPhone SE announcement in the year ago quarter, and so that provides a, a bit of a headwind on the, on the comp. As, as Luca said, as he talked about how we're viewing Q4, the September quarter, we see iPhone accelerating in, in Q4.
+
+Krish Sankar
+Krish Sankar
+Managing Director and Senior Research Analyst at TD Cowen
+00:56:48
+Got it. Very helpful, Tim. My, my final question is on your retail stores, you obviously have a very large retail footprint, and many of your stores seem to have been open for over a year now. How is the foot traffic there, and how to think about sales, or the retail trends in the June quarter and implication for the back half of this year on a seasonality basis?
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:57:09
+Are you I'm sorry, are you talking about our retail stores?
+
+Krish Sankar
+Krish Sankar
+Managing Director and Senior Research Analyst at TD Cowen
+00:57:13
+Yes. Yes.
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:57:14
+Yeah.
+
+Krish Sankar
+Krish Sankar
+Managing Director and Senior Research Analyst at TD Cowen
+00:57:14
+Your retail stores.
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:57:18
+If you look at retail, it's a key part of our go-to-market approach, and it will be so key and such a competitive advantage with Vision Pro. It will give us the opportunity to, to launch a new product and demo to many people in the stores, and so it has many advantages in it, and we continue to roll out more stores. As you know, we just opened two in India last quarter. There's still a lot of countries out there that don't have Apple Stores that we would like to go into. So we, we continue to see it as a key part of, of how we go to market and love the experience that we can provide customers there.
+
+Krish Sankar
+Krish Sankar
+Managing Director and Senior Research Analyst at TD Cowen
+00:58:10
+Awesome. Thanks a lot, Tim. Very helpful.
+
+Tim Cook
+Tim Cook
+CEO at Apple
+00:58:12
+Yeah. Thank you.
+
+Saori Casey
+Saori Casey
+VP of Finance at Apple
+00:58:13
+Thank you, Krish. A replay of today's call will be available for two weeks on Apple Podcasts, at a webcast of apple.com/investor, and via telephone. The number for the telephone replay is 866-583-1035. Please enter the confirmation code 2553017, followed by the pound sign. These replays will be available by approximately 5:00 P.M. Pacific Time today. Members of the press with additional questions can contact Josh Rosenstock at 408-862-1142. Financial analysts can contact me, Saori Casey, with additional questions at 408-974-3123, while Suhasini Chandramouli is on her maternity leave. Thank you again for joining us.
+
+Moderator
+00:59:12
+Once again, this does conclude today's conference. We do appreciate your participation.
+

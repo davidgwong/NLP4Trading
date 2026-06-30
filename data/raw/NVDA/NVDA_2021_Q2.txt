@@ -1,0 +1,548 @@
+Operator
+00:00:02
+Good afternoon. My name is David, and I will be your conference operator today. At this time, I would like to welcome everyone to NVIDIA's Financial Results conference call. All lines have been placed on mute to prevent any background noise. After the speaker's remarks, there will be a question-and-answer session. If you would like to ask a question during this time, simply press star followed by the number one on your telephone keypad. If you would like to withdraw your question, press the pound key. Thank you. Simona Jankowski, you may begin your conference.
+
+Simona Jankowski
+Simona Jankowski
+VP of Investor Relations and Strategic Finance at NVIDIA
+00:00:35
+Thank you. Good afternoon, everyone, and welcome to NVIDIA's conference call for the second quarter of fiscal 2021. With me on the call today from NVIDIA are Jensen Huang, President and Chief Executive Officer, and Colette Kress, Executive Vice President and Chief Financial Officer. I'd like to remind you that our call is being webcast live on NVIDIA's investor relations website. The webcast will be available for replay until the conference call to discuss our financial results for the third quarter of fiscal 2021. The content of today's call is NVIDIA's property. It cannot be reproduced or transcribed without our prior written consent. During this call, we may make forward-looking statements based on current expectations. These are subject to a number of significant risks and uncertainties. Our actual results may differ materially.
+
+Simona Jankowski
+Simona Jankowski
+VP of Investor Relations and Strategic Finance at NVIDIA
+00:01:23
+For a discussion of factors that could affect our future financial results and business, please refer to the disclosure in today's earnings release, our most recent Forms 10-K and 10-Q, and the reports that we may file on Form 8-K with the Securities and Exchange Commission. All our statements are made as of today, August 19th, 2020, based on information currently available to us. Except as required by law, we assume no obligation to update any such statements. During this call, we will discuss non-GAAP financial measures. You can find a reconciliation of these non-GAAP financial measures to GAAP financial measures in our CFO commentary, which is posted on our website. With that, let me turn the call over to Colette.
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:02:08
+Thanks, Simona. Q2 was another extraordinary quarter. The world continued to battle the COVID-19 pandemic, most of our employees continued to work from home. Through the team's agility and dedication, we successfully combined Mellanox into NVIDIA while also delivering a very strong quarter. Revenue was $3.87 billion, up 50% year-on-year, up 26% sequentially, well ahead of our outlook. Starting with gaming, revenue was $1.65 billion, was up 26% year-on-year, up 24% sequentially, significantly ahead of our expectations. The upside was broad-based across geographic regions, products, and channels. Gaming's growth amid the pandemic highlights the emergence of a leading form of entertainment worldwide. For example, the number of daily gamers on Steam, a leading PC game online distributor, is up 25% from pre-pandemic levels.
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:03:20
+NPD reported that U.S. consumer spending on video games grew 30% in the second calendar quarter to a record $11 billion. NVIDIA's PCs and laptops are ideal for the millions of people who are now working, learning, and gaming at home. At the outset of the pandemic, many retail outlets were closed, and demand shifted to online channels. As the quarter progressed and the stores reopened, retail demand picked up. iCafes largely reopened, and online sales continued to thrive. Gaming laptop demand is very strong as students and professionals turn to GeForce-based systems to improve how they work, learn, and game from home. We ramped over 100 new models with our OEM partners, focused on both premium and mainstream price points. In the premium laptop segment, we delivered unparalleled performance with the GeForce RTX 2080 and the 2070 Super GPUs in thin and light form factors.
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:04:28
+We also brought ray tracing to gaming laptops for the first time at price points as low as $999 with the GeForce RTX 2060. In the mainstream segment, we brought the GeForce GTX to laptop price points as low as $699. Momentum continues for our Turing architecture, which enables stunning new visual effects in games and is driving powerful upgrade cycle among gamers. Its RTX technology adds ray tracing and AI to programmable shading and has quickly redefined the new standard for computer graphics. DLSS use the AI capabilities of Turing to boost frame rates by almost 2x while generating crisp image quality. RTX support in blockbuster games continues to grow, including mega hit Death Stranding, the high anticipated Cyberpunk 2077, and the upcoming release of Watch Dogs. These games join Minecraft and other major titles that support NVIDIA RTX ray tracing and DLSS.
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:05:44
+We're in the midst of a 21-day countdown campaign promoting a GeForce special event on September 1st, with each day highlighting a year in the history of GeForce. We don't wanna spoil the surprise, but we encourage you to tune in. We are very pleased with the traction of our GeForce NOW cloud gaming service now in its second quarter of commercial availability. GFN offers the richest content to any game streaming service through partnerships with leading digital game stores, including Valve's Steam, Epic Games, and Ubisoft's Uplay. GeForce NOW enables users with underpowered PC, Macs, or Android devices to access powerful GPUs to play their libraries of PC games in the cloud, extending the universe of gamers that we can reach with GeForce. Just yesterday, we announced that GFN is now supported on Chromebooks, further expanding our reach into tens of millions of users.
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:06:49
+In addition to NVIDIA's own service, GFN is available or coming soon to a number of telecom partners around the world, including SoftBank and KDDI in Japan, Rostelecom and Beeline in Russia, LG U+ in South Korea, and Taiwan Mobile. Moving to ProViz. In Q2 was $203 million in revenue, down 30% year-on-year and down 34% sequentially, with declines in both mobile and desktop workstations. Sales were hurt by lower enterprise demand and with the closure of many offices around the world. Industries negatively impacted during the quarter include automotive, architectural engineering and construction, manufacturing, media and entertainment, and oil and gas. Initiatives by enterprises to enable remote workers drove demand for virtual and cloud-based graphic solutions. Accordingly, our Q2 vGPU bookings accelerated, increasing 60% year-on-year.
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:07:57
+Despite near-term challenges, we are winning new business in areas such as healthcare, including Siemens Healthineers and General Electric, and the public sector. We continue to expand our market opportunity with over 50 leading design and creative applications that are NVIDIA RTX-enabled, including the latest release from Foundry, Chaos Group, and Maxon. These applications provide faster ray tracing and accelerated performance, improving creators' design workflows. The pandemic will have a lasting impact on how we work. Our revenue mix going forward will likely reflect this evolution in enterprise workforce trends, with a greater focus on technologies such as NVIDIA Laptops and Virtual Workstations that enable remote work and virtual collaboration. Moving to automotive. Automotive revenue was $111 million, down 47% year-on-year and down 28% sequentially.
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:09:02
+This was slightly better than our outlook of a 40% sequential decline, as the impact of the pandemic was less pronounced than expected, with auto production volumes starting to recover after bottoming in April. Some of the decline was also due to the roll-off of legacy entertainment revenue, which will remain a headwind in future quarters. In June, we announced a landmark partnership with Mercedes-Benz, which starting in 2024 will launch software-defined intelligent vehicles across an entire fleet in using end-to-end NVIDIA technology. Mercedes will utilize NVIDIA's full technology stack, including the DRIVE AGX computer, DRIVE AV autonomous driving software, and NVIDIA's AI infrastructure spanning from the car to the cloud. Centralizing and unifying computing in the car will make it easier to integrate and upgrade advanced software features as they are developed.
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:10:03
+With over-the-air updates, vehicles can receive the latest autonomous driving and intelligent cockpit features, increasing value and extending the joy of ownership with each software upgrade. This is a transformative announcement for the automotive industry, making the turning point of traditional vehicles becoming high-performance, updatable data centers on wheels. It's also a transformative announcement for NVIDIA's evolving business model as the software content of our platforms grows, positioning us to build a recurring revenue stream. Moving to Data Center. Data Center consists of cloud service providers, public cloud providers, supercomputing centers, enterprises, telecom, and industrial edge. Q2 revenue was a record $1.75 billion, up 167% year-on-year and up 54% sequentially. In Q2, we incorporated a full quarter of contribution from the Mellanox acquisition, which closed on April 27th, the first day of our quarter.
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:11:19
+Mellanox contributed approximately 14% of company revenue and just over 30% of data center revenue. Both compute and networking within data center set a record with accelerating year-on-year growth. The biggest news in data center this quarter was the launch of our Ampere architecture. We are very proud of the team's execution in launching and ramping this technological marvel, especially amid the pandemic. The A100 is the largest chip ever made with 54 billion transistors. It runs our full software stack for accelerating the most compute-intensive workloads. Our software releases include CUDA 11, the new versions of over 50 CUDA-X libraries, and new application frameworks for major AI workloads such as Jarvis for conversational AI and Merlin for deep recommender systems. The A100 delivers NVIDIA's greatest generational leap ever, boosting AI performance by 20x over its predecessor.
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:12:28
+It is also our first universal accelerator, unifying AI training and inference and powering workloads such as data analytics, scientific computing, genomics, edge video analytics, 5G services and graphics. The first Ampere GPU A100 has been widely adopted by all major server vendors and cloud service providers. Google Cloud Platform was the first cloud customer to bring it to market, making it the fastest GPU to come to the cloud in our history. Just this morning, Microsoft Azure announced the availability of massively scalable AI clusters, which are based on the A100 and interconnected with 200 Gbps Mellanox InfiniBand networking. A100 is also getting incorporated into offerings from AWS, Alibaba Cloud, Baidu Cloud, and Tencent Cloud. We announced that the A100 is going to market with more than 50 servers from leading vendors around the world, including Cisco, Dell, Hewlett Packard Enterprise, and Lenovo.
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:13:42
+Adoption of the A100 into leading server makers offerings is faster than any prior launch, with 30 systems expected this summer and over 20 more by the end of the year. The A100 is already winning industry recognition. In the latest A100 training benchmark, MLPerf 0.7, NVIDIA set 16 records, sweeping all categories for commercially available solutions in both per chip and at scale performance based on the A100. MLPerf offers the industry's first and only objective AI benchmark. Since the benchmark was introduced two years ago, NVIDIA has consistently delivered leading results and record performance for both training and inference. NVIDIA also topped the charts in the latest TOP500 list of the fastest supercomputers. The ranking, released in June, shows that eight of the world's top 10 supercomputers use NVIDIA GPUs, NVIDIA's networking or both.
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:14:53
+They include the most powerful systems in the U.S. and Europe. NVIDIA, now combined with Mellanox, powers 2/3 of the top 500 systems on the list, compared with just less than a half for the two companies in total two years ago. In energy efficiency, systems using NVIDIA GPUs are pulling away from the pack. On average, they're nearly 2.8x more powerful efficient than systems without NVIDIA GPUs, measured by gigaflops per watt. The incredible performance and efficiency of the A100 GPU is best amplified by NVIDIA's own new Selene supercomputer, which debuted as number seven on the top 500 list and is the only top 100 system to crack the 20 gigaflops per watt barrier.
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:15:47
+Our engineers were able to assemble Selene in less than four weeks using NVIDIA's open modular DGX SuperPOD reference architecture instead of the typical build time of months or even years. This is the system that we will use to win the MLPerf benchmarks. It is a reference design. It's available for our customers to quickly build a world-class supercomputer. We also brought GPU acceleration to data analytics, one of the largest and fastest growing enterprise workloads. We enabled end-to-end acceleration of the entire data analytics workload pipeline for the first time with NVIDIA's GPUs and software stack in the latest version of Apache Spark released in June. Spark is the world's leading data analytics platform used by more than 500,000 data scientists and 16,000 enterprises worldwide. We have two major milestones to share.
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:16:49
+We have now shipped a cumulative total of 1 billion CUDA GPUs, and the total number of developers in the NVIDIA ecosystem just reached 2 million. It took over a decade to reach 1 million and less than two years to reach the 2 million. Mellanox had fantastic results across the board in its first quarter as part of NVIDIA. Mellanox revenue growth accelerated with strength across Ethernet and InfiniBand products. Our Ethernet shipments reached a new record. Major hyperscale builds drove the upside in the quarter, as growth in cloud computing and AI is fueling increased demand for high-performance networking. Mellanox networking was a critical part of several of our major new product introductions this quarter. These include the DGX AI system, the DGX SuperPOD clusters for our Selene supercomputer, and the EGX Edge AI platform.
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:17:52
+We also launched the Mellanox ConnectX-6 Ethernet NIC, the 11th-generation product of the ConnectX family, and it's designed to meet the needs of modern cloud and hyperscale data centers, where 25, 50, and 100 Gbps is becoming the standard. We expanded our switch networking capabilities with the addition of Cumulus Networks, a privately held network software company that we purchased in June. Cumulus augment our Mellanox acquisition in building out open modern data center. The combination of NVIDIA accelerated computing, Mellanox networking, and Cumulus software enables data centers that are accelerated, disaggregated, and software defined to meet the exponential growth in AI, cloud, and high performance computing. Moving to the rest of the P&L. Q2 GAAP gross margin was 58.8%, and non-GAAP gross margin was 66%. GAAP gross margin declined year-on-year and sequentially due to costs associated with the Mellanox acquisition.
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:19:01
+Non-GAAP gross margins increased by almost 6 points year-on-year, reflecting a shift in product mix with higher data center sales and lower automotive sales. Q2 GAAP operating expenses were $1.62 billion, and non-GAAP operating expenses were $1.04 billion, up 67% and 38% from a year ago, respectively. Q2 GAAP EPS was $0.99, up 10% from a year earlier. Non-GAAP EPS was $2.18, up 76% from a year ago. Q2 cash flow from operations was $1.57 billion. With that, let me turn to the outlook for the third quarter of fiscal 2021. We expect revenue to be $4.4 billion, Â±2%. With that, we expect gaming to be up just over 25% sequentially, with data center to be up in the low to mid-single digits sequentially.
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:20:14
+We expect both ProViz and Auto to be at similar levels as in Q2. GAAP and non-GAAP gross margins are expected to be 62.5% and 65.5% respectively, Â±50 basis points. GAAP and non-GAAP operating expenses are expected to be approximately $1.54 billion and $1.09 billion, respectively. Full year GAAP and non-GAAP OpEx is tracking in line with our outlook of $5.7 billion and $4.1 billion, respectively. GAAP and non-GAAP OI&E are both expected to be expense of approximately $55 million. GAAP and non-GAAP tax rates are both expected to be 8%, Â±1%, excluding discrete items. Capital expenditures are expected to be approximately $225 million-$250 million.
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:21:19
+Further financial details are included in the CFO commentary and other information available on our IR website. In closing, let me highlight upcoming events for the financial community. We will be at the BMO Virtual Technology Summit on August 25th, Citi's 2020 Global Technology Conference on September 9th, Deutsche Bank's Technology Conference on September 14th, and the Evercore's Virtual Menlo Forum, The Future of Mobility, on September 21st. We will also host a financial analyst Q&A with Jensen on October 5th as part of our next virtual GTC. Our earnings call to discuss our third quarter's results is scheduled for Wednesday, November 18th. We will now open the call for questions. Operator, would you please call for questions? Thank you.
+
+Operator
+00:22:13
+Certainly. At this time, I would like to remind everyone, in order to ask a question, press star, then the number one on your telephone keypad. We'll pause for just a moment to compile the Q&A roster. Your first question comes from the line of Vivek Arya with Bank of America. Your line is open.
+
+Vivek Arya
+Vivek Arya
+Analyst at Bank of America
+00:22:34
+Thanks for taking my question, and congratulations on the strong growth and execution. Jensen, I'm wondering how much of the strength that you're seeing in gaming and data center is, you know, maybe more temporary because of COVID or, you know, some customer pull-ins in the data center or so forth? How much of it is more structural and more secular that can continue, even once we get into, hopefully, you know, sooner rather than later, into a more normalized period for the industry?
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:23:06
+Yeah, Vivek, thank you. First of all, we didn't see pull-ins. We're in the beginning of our brand-new product cycle with Ampere. The vast majority of the data center growth came from that. The gaming industry, you know, with all that's happening around the world, and it's really unfortunate, but it's made gaming the largest entertainment medium in the world. More than ever, people are spending time digitally, spending on time, spending out their time in video games. The thing that people haven't realized about video games is that it's not just the game itself anymore.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:23:55
+The variety of different ways that you can play, whether you can hang out with your friends in Fortnite, go to a concert in Fortnite, you're spending time with your friends. You're using it to create to realize your imaginations. People are using it for broadcasts. For, you know, sharing ideas and techniques with other people. Then, of course, it's just an incredibly fun way to spend time even by consumption of a video game. There's just so much that you could do with video games now.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:24:38
+I think that this way of enjoying entertainment digitally has been accelerated as a result of the pandemic. I don't think it's going to return. Video game adoption has been going up over time and pretty steadily. PC is now the single largest entertainment platform. It is the largest gaming platform, and GeForce is now the largest gaming platform in the world. As I mentioned, it's not just about gaming. There's just so many different ways that you can enjoy games. With data center, the things that the structural change that's happening in data center are a couple of different dynamics that are happening at the same time. The first dynamic, of course, is the movement to the cloud.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:25:29
+The way that a cloud data center is built and the way that a enterprise data center or cluster is built is fundamentally different. It's really beneficial to have the ability to accelerate applications that cloud service providers would like to offer, which is basically everything. We know that one of the most important applications of today is artificial intelligence. It's a type of software that really wants acceleration, and NVIDIA's GPU acceleration is the perfect medium, perfect platform for it. The last reason about the data center is the architectural change from hosting applications to hosting services that's driving this new type of architecture called disaggregation versus hyperconverged.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:26:24
+You know, the original name of hyperscalers is a large data center of a whole bunch of hyperconverged computers. The computers of today are really disaggregated. A single application service could be running on multiple servers at the same time, which generates a ton of east-west traffic, and a lot of it is artificial intelligence neural network models. Because of this type of architecture, two components, two types of technologies are really important to the future of cloud. One of them, as I mentioned, was, is acceleration, and our GPU is ideal for it. The other one is high-speed networking, and the reason for that is because the server is now disaggregated.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:27:13
+The application is fractionalized and broken up into a bunch of small pieces that are running across the data center. Whenever an application needs to send parts of the answer to another server for the microservice to run, that transmission is called east-west traffic. The most important thing you could possibly do for yourself is to buy really high speed, low latency networking, and that's what Mellanox is fantastic at. We find ourselves really, really in this perfect condition where the future is gonna be more virtual, more digital, and That's the reason why GeForce is so successful.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:27:57
+We find ourselves in a world where the future is gonna be more autonomous and more AI-driven, and that's the benefit of our GPUs. Lastly, cloud microservice transactions really benefit high-speed networking, and that's where Mellanox comes in. I think that this is the dynamics that I'm describing are permanent, and it's just been accelerated to the present, you know, because of everything that's happening to us. This is the future, and there's no going back. You know, we just found everything accelerated.
+
+Operator
+00:28:35
+Your next question comes from the line of Timothy Arcuri with UBS. Your line is open.
+
+Timothy Arcuri
+Timothy Arcuri
+Analyst at UBS
+00:28:41
+Thanks a lot. Jensen, I guess I had a question on both architecture and also manufacturing. I think on the manufacturing side, you've been, you know, reticent on it now for some time. When, you know, you've been asked in the past about, you know, moving to more of a tiled or, you know, chiplet approach, you've sort of made, you know, light of that. The CPU guys are, you know, clearly taking that approach. I guess the question is, why do you think you won't have to make a similar move? Then on the side of, you know, architecture, the, you know, theme of Hot Chips this week was really how compute demand is far outstripping computing power, then we see this, you know, talk about you and Arm.
+
+Timothy Arcuri
+Timothy Arcuri
+Analyst at UBS
+00:29:16
+I guess, can you talk about, you know, whether, you know, GPU is the future and, you know, maybe the broader opportunity to integrate CPU and GPU? Thanks.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:29:27
+Yeah. We push architecture really hard. The way we push architecture is we start from the system. We believe that the future computer company is a data center scale company. The computing unit is no longer a microprocessor or even a server or even a cluster. The computing unit is an entire data center now. As I was explaining to Vivek just now, a microservice that we're enjoying hundreds of billions of transactions a day, those are broken up into a whole bunch of microservices that are running across the entire data center. The entire data center is running an application.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:30:15
+I mean, that's pretty remarkable thing, and that's happened in the last several years. We were ahead of this trend, and we recognized that, you know, as a computing company, we had to be a data center scale company, and we architect from that standpoint starting. If you look at our architecture, we were the first in the world to create the concept of an NVLink with eight processors being fully synchronized across a computing node. We created the DGX. We recognized the importance of high-speed networking and low latency networking, and that's why we bought Mellanox.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:30:56
+The amount of software that we invented along the way to make it possible for low latency communications, whether it's GPUDirect or recently the invention of GPUDirect Storage, all of that technology was inspired by the idea that you have to think about the data center all in one holistic way. In this current generation with Ampere, we invented the world's first Multi-Instance GPU, which means that our Ampere GPU could simultaneously be one GPU or with NVLink, eight GPUs combined working together. You know, you could think of them as being tiled. Those eight GPUs are working harmoniously together. Each one of the GPUs could fractionalize itself.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:31:50
+If you don't need that much GPU working on your workload, fractionalize into a multi-GPU instance, we call them MIG, a little, tiny instance. Each one of those tiny instances are more powerful and more performant than our entire Volta GPU last time. Whether you like to fractionalize a GPU, which happens oftentimes, create a larger GPU using NVLink, or create an even larger GPU the size of DGX SuperPOD connected together with high speed, low latency networking with Mellanox, we could architect it any way you like. You made the comment about you asked a question about Arm. We've been a long-term partner of Arm, we use Arm in a whole bunch of applications.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:32:40
+Whether it's autonomous driving or a robotics application, the Nintendo Switch console business that we're in, then recently, we brought CUDA to Arm and to bring accelerated computing to Arm. So we work with the Arm team very closely. They're real great, really great guys. One of the specials about the Arm architecture that you know very well is that it's incredibly energy efficient. Because it's energy efficient, it has the headroom to scale into very high performance levels over time. So anyways, we love working with Arm, yes.
+
+Operator
+00:33:26
+Your next question comes from the line of Aaron Rakers with Wells Fargo. Your line is open.
+
+Aaron Rakers
+Aaron Rakers
+Analyst at Wells Fargo
+00:33:32
+Thanks for taking the question and congratulations on the quarter. Just building on some prior questions. The first one, I was just curious if you could help us appreciate kind of the installed base of the gaming GPU business, you know, relative to where we're at in the Turing upgrade cycle. You know, what do we see still on prior generations, be it Pascal or before? Secondly, I was wondering, you know, Colette, could you just give me any kind of updated commentary or views on visibility in the data center business? You know, has that changed over the last three months? You know, what does that look like as you look through the back half of the calendar year? Thank you.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:34:12
+Yeah. Thanks a lot, Aaron. We're still in the ramping of the RTX generation. Turing, the current generation that we're in, is the world's first ray tracing GPU. The RTX technology fuses three fundamental technologies. The programmable shader that we introduced a long time ago that revolutionized computer graphics. We added two new technologies. One technology is a ray tracing acceleration core that makes the tracing of rays and looking for intersections between the ray and the scene, objects in scene super fast. That-- it's a complicated problem. It's a super complicated problem. You want it to be running concurrently to shading so that the ray traversal and the shading of the pixels could be done independently and concurrently.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:35:11
+The second thing is we invented this technology to bring AI, artificial intelligence, using this new type of algorithm called deep learning to computer graphics. One example of its capability is the algorithm we introduced called DLSS, Deep Learning Super Sampling, which allows us to essentially synthesize by learning from previous examples. You know, essentially learning from previous examples of images and remembering it, remembering what beautiful images look like, so that when you take a low-resolution image and you run it through the deep neural network, it synthesizes a high-resolution image that's really, really beautiful. People have commented that it's even more beautiful than native rendered images at the native resolution. The benefit is not only is it beautiful, it's also super fast.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:36:12
+We essentially nearly double the performance of RTX as a result of doing that. You can have the benefit of ray tracing as well as very high, very high resolution and very high speed. That's called RTX. Turing is probably not even close, not even one third, of the total install base of all of our GeForce GPUs, which is as you know, the single largest install base of gaming platforms in the world. We support this large install base, and we're in the process of bringing them to the future with RTX.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:36:57
+Now with the new console generation coming, every single game developer on the planet is going to be doing ray tracing, they're gonna be creating much richer content. Because of multi-platform, cross-platform play, and because of the size of the gaming platform, PC gaming platform, you know, it's really important that these game developers bring the latest generation content to PCs, which is great for us.
+
+Aaron Rakers
+Aaron Rakers
+Analyst at Wells Fargo
+00:37:26
+On the data center visibility?
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:37:30
+Let me see if I can answer this one for you. Yes, we have been talking about our visibility of data center. If you've seen in our Q2 results, you can see that our overall adoption of the NVIDIA computing portfolio has accelerated quite nicely. Keep in mind, we're still really early in the product cycle. A100 is ramping. It's ramping very strong into our existing installed bases but also into new markets. Right now, A100 probably represents less than a quarter of our data center revenues, we still have a lot to grow. We have good visibility looking into Q3 with our hyperscales.
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:38:19
+We have a little bit more of a mixed outlook in terms of our vertical industries, given a lot of the uncertainty in the market and in terms of the overall economy. On-premises are challenged, because of the overall COVID-19, but remember, industries are quickly and continuing to adopt and move to the overall cloud. Overall, we do expect a very strong Q3.
+
+Operator
+00:38:45
+Your next question comes from the line of C.J. Muse with Evercore ISI. Your line is open.
+
+C.J. Muse
+C.J. Muse
+Analyst at Evercore ISI
+00:38:52
+Yeah. Hi, thank you for taking the question. I guess two questions. If I look at your outstanding inventory purchase obligations grew, I think 17% sequentially, is that, you know, as you prepare for, you know, the September 1 launch, can you comment on, you know, gaming visibility into the back half of the year? Then the second question, Jensen, you know, I know you're very focused on platforms and driving recurring revenues. Would love to hear if there's any, you know, particular platforms over the last three months where you've made real headway or gets you excited, you know, whether Jarvis, Merlin, Spark, or whatever. Thank you.
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:39:33
+C.J.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:39:35
+Thanks a lot. Thanks a lot, C.J. We're expecting a really strong second half for gaming. I think this may very well be one of the best gaming seasons ever. The reason for that is because PC gaming has become such a large format. The combination of amazing games like Fortnite and Minecraft and because of the way people game now, they're gaming and they're e-sporting. There's even F1's an esport now. They're hanging out with friends. They're using it to create other content. They're using, you know, game captures to create art. They're sharing it with the community. It's a broadcast medium.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:40:28
+The number of different ways you could game has just really, really exploded, and it works on PCs because all the things that I described, you know, require cameras or keyboards or streaming systems or, but it requires an open system that is multitasking. The PC has just become such a large platform for gaming. The second thing is RTX. It's a home run. You know, we really raised the bar with computer graphics, and the games are so beautiful, it's really, really the next level. You know, it's not been this amazing since we introduced programmable shaders about 15 years ago. For the last 15 years, we've been making programmable shaders better and better and better, it has been getting better.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:41:16
+It's never been a giant leap like this. I mean, RTX brought both artificial intelligence as well as ray tracing to PC gaming. Then the third factor is the console launch. You know, the game developers are really gearing up for a big leap. Because how vibrant the gaming market is right now and how many people around the world is depending on gaming at home, I think it's going to be the most amazing season ever. We're already seeing amazing numbers from our console partner, Nintendo.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:42:01
+The Switch has about to sell more than Super Nintendo, more than all the Famicom, I mean, which was one of the best-selling consoles of all time. I mean, they're on their way to make Switch the most successful gaming platform of all time. I'm super excited for them. I think it's going to be a quite a huge second half of gaming.
+
+Operator
+00:42:31
+Your next question comes from the line of Toshiya Hari with Goldman Sachs. Your line is open.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:42:37
+Colette, I feel like I missed C.J.'s second question. Could we jump on and answer it?
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:42:46
+I think the question was regarding our inventory purchases on that piece.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:42:52
+Right.
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:42:52
+Is that the part of your referring to?
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:42:54
+Yeah, that's right.
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:42:55
+Keep in mind.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:42:55
+That's it, yeah.
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:42:57
+Yeah. Keep in mind, C.J., that when you think about the complexity of the products that we are building, we have extremely long lead times, both in terms of what we produce for the data center, our full systems that we need to do, as well as what you are seeing now between the sequential growth between Q2 and Q3 for overall gaming. All of that is in preparation for the second half. Nothing unusual about it other than, yep, we've got to hit those revenue numbers that are in our Q3 guidance.
+
+C.J. Muse
+C.J. Muse
+Analyst at Evercore ISI
+00:43:32
+Okay.
+
+Operator
+00:43:34
+Your next question comes from the line of Toshiya Hari with Goldman Sachs. Your line is open.
+
+Toshiya Hari
+Toshiya Hari
+Analyst at Goldman Sachs
+00:43:41
+Hi. Good afternoon, and thank you so much for taking the question. I had one for Jensen and another one for Colette. Jensen, just following up on the data center business, as you, as you probably know, quite a few of your peers have been talking about potential digestion of capacity on the part of their hyperscale customers over the next, call it, six to 12 months. Curious, is that something that you think about, worry about in your data center business, or do you have enough idiosyncratic growth drivers like the A100 ramp and I guess the breadth that you've built within your data center business across compute and networking, are those enough for you to buck the trend within data center over the next six to 12 months?
+
+Toshiya Hari
+Toshiya Hari
+Analyst at Goldman Sachs
+00:44:31
+The second one for Colette, just on gross margins. You're guiding October quarter gross margins down 50 basis points sequentially. Based on the color that you provided for the individual segments, it looks like mix remains pretty positive. Just curious what's driving the marginal decline in gross margins in the October quarter. Thank you.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:44:55
+Yeah, thank you. Thanks for the question. Our data center trend is really tied to a few factors. One is the proliferation of using deep learning and artificial intelligence in all the services that are in by the cloud service providers. I think it's fair to say that over the last several years, the number of breakthroughs in artificial intelligence has been really terrific. We're seeing anywhere from 10 times, 10x more computational requirement each year to, you know, more than that.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:45:41
+In the last three years, we've seen somewhere between 1,000x to 3,000x increase in the size of model, the computational requirement necessary to create these AI models and to deploy these AI models. The number one trend that we are probably indexed to is the breakthroughs of AI and the usefulness of AI and how people are using it. One of the I remember the C.J. Question now, and I'll answer this along with that. One of the things that we look for and you should look for is how what kind of breakthroughs are based on deep learning and based on AI that these services all demand.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:46:29
+There are three big ones, just gigantic ones. Of course, one of them is natural language understanding. The ability to take very complicated text and use deep learning to create essentially a dimension reduction, called deep embedding, dimension reduction, on that body of text so that you could use that vector as a way to teach a recommender system, which is the second major breakthrough, the recommender system, on how to predict and make a recommendation to somebody. Recommendation on ads and videos, and there are trillions of videos on the web. You need ways to recommend them. Books and news and just the amount of information that is going down, that is in true dynamic form require these recommenders to be instantaneous.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:47:27
+The first one is natural language understanding. The second one is the recommender system. Gigantic breakthroughs in the last several years. Third is conversational AI. I mean, we're gonna have conversational agents that are just super clever and they can predict what you're about to ask. They're gonna predict the right answer for you, make recommendations to you based on the three pillars that I just described. I haven't even started talking about robotics, the breakthroughs that are happening there with all the factories you need to automate, and the breakthroughs that we're seeing in self-driving cars. The models there are really improving fast.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:48:08
+The answer to, you, Toshiya and C.J. are kind of similar that on the first one, we're indexed to AI. The second, we're indexed to breakthroughs of AI, so that it can continue to consume more and more capability and more technology. The third thing that we're indexed to is the movement of workloads to the cloud. It is now possible to do rendering in the cloud, remote graphics workstations in the cloud, and NVIDIA Virtual Workstations is in every single cloud. You could do big data analytics in the cloud. These applications, I've just given you a few applications where you can do scientific computing in the cloud. These applications all have fundamentally different computing architectures.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:49:02
+NVIDIA is the only accelerated architecture that allows you to do microservices for conversational AI, and other types of AI applications to scale up applications like high performance computing, training, big data analytics, to virtualize applications like workstations. Our platform is universal. These three stacks that I just described are supremely complex. Virtualized, microservices-based, scale-up based. These bare metal scale up. These are complicated, and it's one of the reasons why we bought Mellanox, because they're at the core and at the intersection of all of that. The storage, the networking, the security, the virtualization, they're at the intersection of all of that. I just described three dynamics that are powerful and are at the early stages yet.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:50:04
+Those are the things that we're really indexed to. Lastly, when we introduce a new platform, like Ampere, we're in the beginning of a multiyear product cycle. Ampere is such a gigantic breakthrough. It's the first universal GPU we've ever created. It is both able to scale up as well as scale out. Scale up as a multi-GPU scale out is fractionalization, multi-instance GPUs. It saves money, tremendous amount of money for people who use it. It speeds up their application, it reduces their TCO. Their TCO value just goes through the roof. We're in the beginning of this multiyear cycle, the enthusiasm has been fantastic.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:50:58
+This is the fastest ramp we've ever had, and so we're gonna keep on racing through the second half.
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:51:07
+Okay. Toshiya, you asked a question regarding our guidance going forward, regarding gross margin. Within our Q3 guidance, we have just a small decline in our gross margin from Q2. Most of that is really associated with mix, but also a little bit in terms of the ramping of our new Ampere architecture products that we have. Keep in mind, our data center will likely be a lower percentage of total revenue, given the strong overall gaming growth that we expect between Q2 and Q3. Within that gaming growth, keep in mind consoles are also included, which will continue to be below our company totals average gross margin, and that is expected to be up strongly quarter-over-quarter for our overall console shipments. We're gonna be ramping those new architectures.
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:52:03
+Over time, we have the ability to expand our gross margin as Ampere GPUs mature, too.
+
+Operator
+00:52:13
+Your next question comes from the line of Stacy Rasgon with Bernstein Research. Your line is open.
+
+Stacy Rasgon
+Stacy Rasgon
+Analyst at Bernstein Research
+00:52:19
+Hi, guys. Thanks for taking my question. I wanted to dig into data center a little bit. This is a question for Colette. In the quarter, ex Mellanox data center was up, you know, core data center maybe 6%, 7%. The guide looks to be roughly similar to that into Q3. Can you talk to us a little bit about what's driving the trajectory? Are you more demand or more supply limited at this point? What does your supply situation look like? What are the lead times, especially on the A100 products for data center look like at this point? Like, if you had more capacity available, do you think you'd have, like, a stronger trajectory than you have right now?
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:52:59
+Stacy, thanks for the question. Let me first start on our Q3 outlook and what we're seeing and when we think about our demand and our supply. We're very comfortable with the supply that we have. Keep in mind our products are quite complex and a lot of our time is spent in terms of procuring every aspect of that supply over multiple quarters previously. That's how we work. We are very confident with the overall supply that we have across the board in data center. Keep in mind that's not just A100. We are continuing to sell our V100, our T4, and we're also bringing new versions of the A100 coming to overall market. I hope that helps you understand our statement on where we have in terms of the Q3 guidance.
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:53:53
+Let's see if Jensen wants to add a little bit more to that.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:53:58
+Well, you know, when we're ramping, we sure love to have more and sooner. you know, this is our plan we're executing to the plan. It is a very complicated product, as Colette mentioned.
+
+Stacy Rasgon
+Stacy Rasgon
+Analyst at Bernstein Research
+00:54:16
+Got it. Got it. Just a quick follow-up. Within the data center guidance, how do you think about, like, the core data center sequential growth versus Mellanox?
+
+Colette Kress
+Colette Kress
+EVP and CFO at NVIDIA
+00:54:28
+In terms of moving from Q2 to Q3, we believe that most of the actual growth that we will receive in that low single digits to mid-single digit growth will likely stem from NVIDIA Compute, will be the largest driver of that.
+
+Operator
+00:54:49
+Your next question comes from the line of Joseph Moore with Morgan Stanley. Your line is open.
+
+Joseph Moore
+Joseph Moore
+Analyst at Morgan Stanley
+00:54:55
+Great. Thank you. I wonder if I could ask a longer-term question about the, how you guys see the importance of process technology. There's been a lot of discussion around that in the CPU domain, but, you know, you guys haven't really felt the need to be first on 7 nm, and you've done very well. Just how important do you think it is to be early in a new process node, and how does that factor into the cycle of innovation at NVIDIA?
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:55:20
+Yeah. First of all, thanks, Joe. The process technology is a lot more complex than a number. I think people have simplified it down to almost a ridiculous level. You know, process technology, we have a really awesome process engineering team. World-class. Everybody will recognize it as absolutely world-class. We work with the foundries, we work with TSMC really closely to make sure that we engineer transistors that are ideal for us, that we engineer metallization systems that's ideal for us. It's a complicated thing. We do it at high art. The second part of it is where architecture, where the process technology and the rest of the design process, the architecture of the chip.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:56:15
+In the final analysis, what NVIDIA has paid for is architecture, not procurement of transistors. We paid for architecture, and there's a vast difference between our architecture and the second-best architecture and the rest of the architectures. The difference is incredible. We are easily twice the energy efficiency all the time, irrespective of the number of the transistor size. So it must be more complicated than that. So we put a lot of energy into that. The last thing I would say is that going forward, it's really about data center scale computing. Going forward, you optimize at the data center scale.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:57:00
+The reason why I know this for a fact is because if you were a software engineer, you would be sitting at home right now, and you would write a piece of software that runs on the entire data center in the cloud. You have no idea what's underneath it, nor do you care. What you really want is to make sure that that data center is as high throughput as possible. There are a lot of code in there, you know. What NVIDIA has decided to do over the years is to take our game to a new level. Of course, we start with building the world's best processors, and we use the world's best foundries, and we partner with them very closely to engineer the best process for us.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:57:40
+We partner with the best packaging companies to create the world's best packaging. We're the world's first user of CoWoS. I'm pretty sure we're still the highest volume by far of 2.5D and 3D packaging. We start from a great chip. We start from a great chip, but we don't end there. That's just the beginning for us. Now, we take this thing all the way through systems, the system software, algorithms, networking, all the way up to the entire data center. The difference is absolutely shocking. You know, we built our data center, Selene, it took us four weeks. We put up Selene in four weeks' time.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:58:28
+It is the seventh fastest supercomputer in the world, one of the fastest AI supercomputers in the world. It's the most energy efficient supercomputer in the world, it broke every single record in MLPerf. That kinda shows you something about the scale that we work and the complexity of the work that we do. you know, this is the future is about data centers.
+
+Operator
+00:59:00
+There are no further questions at this time. Jensen Huang, I turn the call back over to you.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+00:59:06
+Thank you. The accelerated computing model we pioneered has clearly passed the tipping point. Adoption of NVIDIA computing is accelerating. On this foundation and leveraging one architecture, we have transformed our company in three dimensions. First, NVIDIA is a full-stack computing platform company, offering the world's most dynamic industries the chips, systems, software, and libraries like NVIDIA AI to tackle their most pressing challenges. Second, NVIDIA is a data center scale company with capabilities to architect, build, and operate the most advanced data centers. The data center is the new computing unit. With this capability, we can create modern data center architectures that our computer maker partners can then scale out to the world's industries.
+
+Jensen Huang
+Jensen Huang
+President and CEO at NVIDIA
+01:00:01
+Third, NVIDIA is a software-defined company today with rich software content like GeForce NOW, NVIDIA Virtual Workstation in the cloud, NVIDIA AI, and NVIDIA DRIVE that will add recurring software revenue to our business model. In the coming years, AI will revolutionize software. Robotics will automate machines, and the virtual and physical worlds will become increasingly integrated through VR and AR. Industry advancements will accelerate, and NVIDIA accelerated computing will play an important role. Our next GTC will be coming on October 5th, again from my kitchen. Join me. I have some exciting developments to share with you. Thanks, everyone.
+
+Operator
+01:00:53
+This concludes today's conference call. You may now disconnect.
+
